@@ -123,20 +123,6 @@
     display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
   }
 
-  .residence-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2px;
-    background: var(--espresso);
-    border-bottom: 1px solid var(--marble);
-  }
-  .residence-gallery img {
-    width: 100%; height: min(24vw, 255px);
-    object-fit: cover;
-    display: block;
-  }
-  @media (max-width: 650px) { .residence-gallery { grid-template-columns: repeat(2, 1fr); } .residence-gallery img { height: 36vw; } }
-
   .photo-panel { margin: 0; line-height: 0; background: var(--espresso); }
   .photo-panel img {
     width: 100%;
@@ -309,15 +295,6 @@
     </div>
   </div>
 
-  <div class="residence-gallery" aria-label="Residence gallery">
-    <img src="gallery/outdoor-kitchen.jpg" alt="Covered outdoor kitchen and pool pavilion with stone arches and antler chandelier">
-    <img src="gallery/foyer.jpg" alt="Two-story foyer with curved stair, columns, and wood floors">
-    <img src="gallery/great-room.jpg" alt="Great room with fireplace, gallery, and formal entry">
-    <img src="gallery/home1.webp" alt="Entry and stair of a private residence">
-    <img src="gallery/home2.webp" alt="Kitchen and gathering room of a private residence">
-    <img src="gallery/lakefront-clean.png" alt="Dining room and kitchen of a lakefront residence">
-  </div>
-
   <section id="services">
     <div class="sec-head">
       <h2 class="serif">Luxury &amp; Elite Estate Management</h2>
@@ -417,11 +394,6 @@
   <figure class="photo-panel">
     <img src="gallery/great-room.jpg" alt="Great room with fireplace facing the formal entry">
     <figcaption class="photo-caption">Occupied homes and second residences</figcaption>
-  </figure>
-
-  <figure class="photo-panel">
-    <img src="gallery/lakefront-clean.png" alt="Dining room, kitchen, and stone fireplace of a lakefront residence">
-    <figcaption class="photo-caption">Lakefront residences</figcaption>
   </figure>
 
   <section id="standard" style="background: var(--silk);">
