@@ -142,6 +142,8 @@
     border-bottom: 1px solid var(--marble);
   }
 
+  .mark-band { text-align: center; }
+  .mark-note { margin: 12px auto 0; max-width: 520px; font-size: 12.5px; color: var(--taupe); letter-spacing: 0.02em; }
   section { padding: 40px 28px; border-bottom: 1px solid var(--marble); }
   .sec-head { text-align: center; margin-bottom: 26px; }
   .sec-head h2 { margin: 0 0 8px; font-size: 25px; color: var(--espresso); }
@@ -296,10 +298,18 @@
     </div>
   </div>
 
-  <figure class="photo-panel">
-    <img src="gallery/foyer.jpg" alt="Entry hall and stair of a private residence">
-    <figcaption class="photo-caption">Interior care · stairs, hearths, fine surfaces</figcaption>
-  </figure>
+  <section id="mark">
+    <div class="mark-band">
+      <svg viewBox="0 0 200 200" width="148" height="148" role="img" aria-label="Apex private estate care mark">
+        <circle cx="100" cy="100" r="92" fill="none" stroke="#b08d57" stroke-width="1.2"/>
+        <circle cx="100" cy="100" r="86" fill="none" stroke="#d9cfc0" stroke-width="0.8"/>
+        <text x="100" y="120" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="74" fill="#3a2f2a">A</text>
+        <text x="100" y="152" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="5" fill="#7a6a58">APEX</text>
+      </svg>
+      <p class="mark-note">Discretion by default. Images of your home are sent only to you, never posted.</p>
+    </div>
+  </section>
+
   <section id="services">
     <div class="sec-head">
       <h2 class="serif">Private Estate Care &amp; Concierge</h2>
@@ -322,10 +332,6 @@
 
 
 
-  <figure class="photo-panel">
-    <img src="gallery/home2.webp" alt="Kitchen island and gathering room with wood beams">
-    <figcaption class="photo-caption">Kitchens · gathering rooms</figcaption>
-  </figure>
   <section id="standard" style="background: var(--silk);">
     <div class="sec-head">
       <div class="eyebrow">How we work</div>
@@ -371,10 +377,6 @@
     </div>
   </section>
 
-  <figure class="photo-panel">
-    <img src="gallery/outdoor-kitchen.jpg" alt="Stone outdoor kitchen beside the pool">
-    <figcaption class="photo-caption">Pool pavilion · outdoor kitchen · grounds</figcaption>
-  </figure>
   <section id="inquire" style="background: var(--silk);">
     <div class="sec-head">
       <div class="eyebrow">Private estate care</div>
@@ -438,10 +440,6 @@
     </div>
   </section>
 
-  <figure class="photo-panel">
-    <img src="gallery/great-room.jpg" alt="Great room with fireplace facing the formal entry">
-    <figcaption class="photo-caption">Occupied homes and second residences</figcaption>
-  </figure>
   <footer>
     <strong>Apex Luxury Concierge and Private Estate Care</strong>
     <span class="footer-contact">200 Hamilton Oaks Dr, Ste O2, Hot Springs, Arkansas 71913<br>
