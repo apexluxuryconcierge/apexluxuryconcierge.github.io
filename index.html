@@ -407,11 +407,8 @@
             </select>
           </div>
           <div>
-            <label for="r-size">Residence scale</label>
-            <select id="r-size">
-              <option value="1.35">3,000 – 4,500 sq. ft.</option>
-              <option value="1.75">4,500 – 7,000+ sq. ft.</option>
-            </select>
+            <label for="r-size">Approximate square footage</label>
+            <input id="r-size" type="text" placeholder="e.g. 4,200">
           </div>
           <div>
             <label for="r-name">Your name</label>
@@ -474,8 +471,7 @@
     const reg = document.getElementById("r-region").value;
     const sel = document.getElementById("r-tier");
     const lbl = sel.options[sel.selectedIndex].text;
-    const scale = document.getElementById("r-size");
-    const size = scale.options[scale.selectedIndex].text;
+    const size = document.getElementById("r-size").value.trim() || "(not given)";
     const val = document.getElementById("q-val").textContent;
     const nm = document.getElementById("r-name").value.trim();
     const email = emailInput.value.trim();
@@ -489,7 +485,7 @@
       "Phone: " + (phone || "(not given)"),
       "Region: " + reg,
       "Service: " + lbl,
-      "Residence scale: " + size,
+      "Square footage: " + size,
       "Estimate: requested",
       "Notes: " + (notes || "(none)")
     ];
