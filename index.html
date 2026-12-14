@@ -218,6 +218,10 @@
   .add-on h4 { margin: 0 0 6px; font-size: 14px; color: var(--espresso); }
   .add-on p { margin: 0; font-size: 12.5px; color: var(--taupe); }
 
+  .photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; max-width: 880px; margin: 0 auto; }
+  .photos figure { margin: 0; }
+  .photos img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; border-radius: 4px; border: 1px solid var(--marble); }
+  .photos figcaption { margin-top: 10px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--champagne); text-align: center; }
   .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 16px; }
   .pillar { background: var(--pearl); border: 1px solid var(--marble); border-radius: 4px; padding: 20px 18px; }
   .pillar-num { font-family: Georgia, serif; font-size: 13px; letter-spacing: 0.18em; color: var(--champagne); margin-bottom: 8px; }
@@ -317,7 +321,7 @@
     <div class="hero-crest"><svg viewBox="0 0 100 120" width="64" height="77" role="img" aria-label="Foxhound crest"><path d="M50 4 L92 16 V58 C92 86 72 106 50 116 C28 106 8 86 8 58 V16 Z" fill="none" stroke="#9B7E4F" stroke-width="2"/><path d="M50 12 L84 22 V58 C84 81 68 98 50 107 C32 98 16 81 16 58 V22 Z" fill="none" stroke="#9B7E4F" stroke-width="0.8"/><text x="50" y="77" text-anchor="middle" font-family="Baskerville, Garamond, Georgia, 'Times New Roman', serif" font-size="58" fill="#231F1B">F</text></svg></div>
     <div class="eyebrow">Fayetteville · Bentonville · Hot Springs</div>
     <h1 class="serif">Protect the assets that matter.</h1>
-    <p class="hero-lead">Trusted. Detail-Oriented. Professionals.</p>
+    <p class="hero-lead">Trusted. Detail-Oriented. Professional.</p>
     <p class="hero-detail">We handle the details that make luxury ownership seamless.</p>
     <div class="hero-actions">
       <a href="#inquire" class="btn btn-primary">Request an estimate</a>
@@ -359,7 +363,7 @@
           <span class="svc-icon" aria-hidden="true">+</span>
         </button>
         <div class="svc-panel" id="svc-panel-3" role="region" aria-labelledby="svc-btn-3" hidden>
-          <ul class="service-list"><li>Luxury pantry / closet decluttering</li><li>Seasonal wardrobe rotation</li><li>Fine linen care coordination</li><li>High touch housekeeping oversight</li></ul>
+          <ul class="service-list"><li>Pantry and closet decluttering</li><li>Seasonal wardrobe rotation</li><li>Fine linen care coordination</li><li>High touch housekeeping oversight</li></ul>
         </div>
       </div>
       <div class="svc">
@@ -370,6 +374,56 @@
         </button>
         <div class="svc-panel" id="svc-panel-4" role="region" aria-labelledby="svc-btn-4" hidden>
           <p class="service-text">Weekly or bi-weekly walk-throughs of vacant properties to check for leaks, HVAC failures, storm damage, or security issues. Complete with photo reports.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <button type="button" class="svc-btn" id="svc-btn-5" aria-expanded="false" aria-controls="svc-panel-5">
+          <span class="svc-num">05</span>
+          <span class="svc-title serif">Guest, Event &amp; Holiday Preparation</span>
+          <span class="svc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel" id="svc-panel-5" role="region" aria-labelledby="svc-btn-5" hidden>
+          <ul class="service-list"><li>Preparing guest suites with fresh linens, flowers, and welcome amenities</li><li>Pre-event walk-throughs and post-event reset</li><li>Holiday décor coordination, installation, and takedown</li><li>Seasonal and entertaining preparation</li></ul>
+        </div>
+      </div>
+      <div class="svc">
+        <button type="button" class="svc-btn" id="svc-btn-6" aria-expanded="false" aria-controls="svc-panel-6">
+          <span class="svc-num">06</span>
+          <span class="svc-title serif">Personal Concierge &amp; Errands</span>
+          <span class="svc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel" id="svc-panel-6" role="region" aria-labelledby="svc-btn-6" hidden>
+          <p class="service-text">Discreet errands handled on your behalf: grocery and specialty provisioning, dry cleaning and tailoring pickup, gift sourcing, reservations, and personal deliveries.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <button type="button" class="svc-btn" id="svc-btn-7" aria-expanded="false" aria-controls="svc-panel-7">
+          <span class="svc-num">07</span>
+          <span class="svc-title serif">Mail, Packages &amp; Key Custody</span>
+          <span class="svc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel" id="svc-panel-7" role="region" aria-labelledby="svc-btn-7" hidden>
+          <p class="service-text">Daily or scheduled mail and package collection, delivery receiving, and logged key and access-code custody, with a record of every entry and exit.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <button type="button" class="svc-btn" id="svc-btn-8" aria-expanded="false" aria-controls="svc-panel-8">
+          <span class="svc-num">08</span>
+          <span class="svc-title serif">Move-In, Move-Out &amp; Arrival Coordination</span>
+          <span class="svc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel" id="svc-panel-8" role="region" aria-labelledby="svc-btn-8" hidden>
+          <p class="service-text">Coordination of movers, installers, and furnishing deliveries, along with unpacking, placement, and a fully prepared home on the day you arrive.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <button type="button" class="svc-btn" id="svc-btn-9" aria-expanded="false" aria-controls="svc-panel-9">
+          <span class="svc-num">09</span>
+          <span class="svc-title serif">Pet, Plant &amp; Seasonal Care</span>
+          <span class="svc-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="svc-panel" id="svc-panel-9" role="region" aria-labelledby="svc-btn-9" hidden>
+          <ul class="service-list"><li>Pet feeding, visits, and walking coordination</li><li>Indoor plant and floral care</li><li>Seasonal readiness checklists</li><li>Storm preparation and post-storm property checks</li></ul>
         </div>
       </div>
     </div>
@@ -399,6 +453,29 @@
     </div>
   </section>
 
+  <section id="assurance">
+    <div class="sec-head">
+      <div class="eyebrow">Our assurance</div>
+      <h2 class="serif">Entrusted with your home. Held to your standard.</h2>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><div class="pillar-num">I.</div><h4>References available</h4><p>Private references from long-standing estate clients, furnished upon request.</p></div>
+      <div class="pillar"><div class="pillar-num">II.</div><h4>Background checked</h4><p>Every member of our team is thoroughly vetted before entering a client’s residence.</p></div>
+      <div class="pillar"><div class="pillar-num">III.</div><h4>Quality guarantee</h4><p>If a detail falls short of your expectations, we return and make it right at no additional charge.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="sec-head">
+      <div class="eyebrow">The Foxhound standard</div>
+      <h2 class="serif">Quiet details, perfectly kept.</h2>
+    </div>
+    <div class="photos">
+      <figure><img src="linens.jpg" alt="Stacked fine linens in a quiet corner" loading="lazy"><figcaption>Fine linens</figcaption></figure>
+      <figure><img src="nightstand.jpg" alt="Fresh bouquet on a bedside nightstand" loading="lazy"><figcaption>Fresh flowers</figcaption></figure>
+    </div>
+  </section>
+
  <section id="regions">
     <div class="sec-head">
       <div class="eyebrow">Private residences only</div>
@@ -407,11 +484,11 @@
     <div class="regions">
       <div class="region">
         <h4 class="serif">Fayetteville</h4>
-        <p>Private homes and estates. Interior care, outdoor upkeep, and guest-ready support.</p>
+        <p>Distinguished homes and private estates across the Ozark foothills. Discreet interior care, grounds coordination, and impeccably guest-ready residences, arranged to your standard.</p>
       </div>
       <div class="region">
         <h4 class="serif">Bentonville</h4>
-        <p>Private residences, second homes, and luxury concierge support.</p>
+        <p>Executive residences and second homes in Bentonville’s most sought-after neighborhoods. Pre-arrival preparation, white-glove household oversight, and one trusted point of contact for owners who travel.</p>
       </div>
       <div class="region">
         <h4 class="serif">Hot Springs</h4>
@@ -443,6 +520,11 @@
               <option value="vendor">Vendor and contractor liaison</option>
               <option value="household">White glove household care and organization</option>
               <option value="watch">Routine home watch and inspection</option>
+              <option value="guest">Guest, event and holiday preparation</option>
+              <option value="errands">Personal concierge and errands</option>
+              <option value="mail">Mail, package and key management</option>
+              <option value="move">Move-in and move-out coordination</option>
+              <option value="care">Pet, plant and seasonal care</option>
             </select>
           </div>
           <div>
